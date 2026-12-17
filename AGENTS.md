@@ -24,7 +24,7 @@ dotnet run                             # serves Index (/) and /Home/Privacy
 
 ## 3. Coding standards and design patterns
 
-- No `.editorconfig`, analyzers, or formatter config. Match the existing style: file-scoped namespaces are not used; one class per file; namespaces follow `pipelines_dotnet_core.<Folder>`.
+- No `.editorconfig`, analyzers, or formatter config. Match the existing style: block-scoped namespaces, one class per file, namespaces follow `pipelines_dotnet_core.<Folder>`.
 - MVC pattern: controllers return `View()`; views are under `Views/<Controller>/<Action>.cshtml`.
 - Services are registered in `Startup.ConfigureServices`; middleware order is set in `Startup.Configure`.
 
